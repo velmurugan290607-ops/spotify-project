@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="main-container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="nav">
+                <div class="nav-option active">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Home</span>
+                </div>
+                <div class="nav-option">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <span>Search</span>
+                </div>
+            </div>
+            <div class="library">
+                <div class="options">
+                    <div class="lib-option nav-option">
+                        <i class="fa-solid fa-book"></i>
+                        <span>Your Library</span>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-plus"></i>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </div>
+                </div>
+                <div class="lib-box">
+                    <div class="box">
+                        <p class="box-p1">Create your first playlist</p>
+                        <p class="box-p2">It's easy, we'll help you</p>
+                        <button class="badge">Create playlist</button>
+                    </div>
+                    <div class="box">
+                        <p class="box-p1">Let's find some podcasts to follow</p>
+                        <p class="box-p2">We'll keep you updated on new episodes</p>
+                        <button class="badge">Browse podcasts</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <div class="sticky-nav">
+                <div class="sticky-nav-icons">
+                    <i class="fa-solid fa-chevron-left"></i>
+                    <i class="fa-solid fa-chevron-right hide"></i>
+                </div>
+                <div class="sticky-nav-options">
+                    <button class="badge nav-item hide">Explore Premium</button>
+                    <button class="badge nav-item dark-badge"><i class="fa-regular fa-circle-down" style="margin-right: 5px;"></i> Install App</button>
+                    <i class="fa-regular fa-user nav-item"></i>
+                </div>
+            </div>
+
+            <div class="content">
+                <h2>Top Songs</h2>
+                <div class="cards-container" id="song-list">
+                    <!-- Song cards will be injected here by JS -->
+                </div>
+            </div>
+            
+            <br><br><br><br><br> <!-- Spacer for bottom player -->
+        </div>
+    </div>
+
+    <!-- Bottom Player -->
+    <div class="music-player">
+        <div class="album">
+            <img src="1.jpeg" class="album-img" id="current-cover" alt="Album Cover">
+            <div class="album-info">
+                <p class="album-title" id="current-title">Song Title</p>
+                <p class="album-artist" id="current-artist">Unknown Artist</p>
+            </div>
+            <i class="fa-regular fa-heart album-icon"></i>
+        </div>
+        <div class="player">
+            <div class="player-controls">
+                <i class="fa-solid fa-shuffle player-control-icon"></i>
+                <i class="fa-solid fa-backward-step player-control-icon" id="prev-btn"></i>
+                <i class="fa-solid fa-circle-play player-control-icon play-icon" id="play-pause-btn"></i>
+                <i class="fa-solid fa-forward-step player-control-icon" id="next-btn"></i>
+                <i class="fa-solid fa-rotate-right player-control-icon"></i>
+            </div>
+            <div class="playback-bar">
+                <span class="curr-time" id="current-time">0:00</span>
+                <input type="range" min="0" max="100" class="progress-bar" id="progress-bar" value="0">
+                <span class="tot-time" id="total-time">0:00</span>
+            </div>
+        </div>
+        <div class="controls">
+            <i class="fa-solid fa-microphone"></i>
+            <i class="fa-solid fa-bars"></i>
+            <i class="fa-solid fa-desktop"></i>
+            <i class="fa-solid fa-volume-high" id="volume-icon"></i>
+            <input type="range" min="0" max="100" class="volume-bar" id="volume-bar" value="100">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
